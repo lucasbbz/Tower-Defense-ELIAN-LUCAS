@@ -1,0 +1,3 @@
+/Users/lucasbarbazza/Desktop/4A/Computer Science/Tower Defense/ProjetTowerDefense - 25-11-2025/build/CMakeFiles/TowerDefense.dir
+/Users/lucasbarbazza/Desktop/4A/Computer Science/Tower Defense/ProjetTowerDefense - 25-11-2025/build/CMakeFiles/edit_cache.dir
+/Users/lucasbarbazza/Desktop/4A/Computer Science/Tower Defense/ProjetTowerDefense - 25-11-2025/build/CMakeFiles/rebuild_cache.dir
